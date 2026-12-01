@@ -176,7 +176,10 @@
         "ora": "15:00",
         "campo": "Campo Sportivo Comunale Oliveri Luigi e Pasquale, Campo Ligure",
         "descrizione": "Campionato Seconda Categoria - Giornata 8",
-        "risultato": null
+        "risultato": {
+            "casa": 3,
+            "trasferta": 3
+        }
     },
     {
         "uid": "resistente@figc-r351573n7347l37150c14l1571-014",
