@@ -85,7 +85,10 @@
         "ora": "21:00",
         "campo": "Campo sportivo Ex Corderia",
         "descrizione": "Campionato UISP - Giornata 6",
-        "risultato": null
+        "risultato": {
+            "casa": 1,
+            "trasferta": 0
+        }
     },
     {
         "uid": "resistente@mujeres-r351573n7347l37150c14l1571-007",
