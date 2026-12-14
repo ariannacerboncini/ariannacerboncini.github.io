@@ -202,7 +202,10 @@
         "ora": "12:45",
         "campo": "Campo sportivo Monsignor Erasmo Sanguineti",
         "descrizione": "Campionato Seconda Categoria - Giornata 10",
-        "risultato": null
+        "risultato": {
+            "casa": 3,
+            "trasferta": 5
+        }
     },
     {
         "uid": "resistente@figc-r351573n7347l37150c14l1571-016",
