@@ -215,7 +215,10 @@
         "ora": "14:30",
         "campo": "Impianto sportivo Mauro Morgavi",
         "descrizione": "Campionato Seconda Categoria - Giornata 11",
-        "risultato": null
+        "risultato": {
+            "casa": 2,
+            "trasferta": 2
+        }
     },
     {
         "uid": "resistente@figc-r351573n7347l37150c14l1571-017",
