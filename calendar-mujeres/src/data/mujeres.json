@@ -98,7 +98,10 @@
         "ora": "21:00",
         "campo": "Centro sportivo Aldo Gastaldi",
         "descrizione": "Campionato UISP - Giornata 7",
-        "risultato": null
+        "risultato": {
+            "casa": 2,
+            "trasferta": 5
+        }
     },
     {
         "uid": "resistente@mujeres-r351573n7347l37150c14l1571-008",
